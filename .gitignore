@@ -91,3 +91,4 @@ target/
 # virtual environments
 venv/
 /data
+/models
