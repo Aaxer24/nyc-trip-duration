@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1787117823832
+current_stage: None
+description: ''
+last_updated_timestamp: 1787117823832
+name: XGB Final Model
+run_id: 7b5f7435c5df468ca4aebb64fbfd1eef
+run_link: ''
+source: file:///D:/trip-duration/mlruns/0/7b5f7435c5df468ca4aebb64fbfd1eef/artifacts/model
+status: READY
+status_message: null
+storage_location: file:///D:/trip-duration/mlruns/0/7b5f7435c5df468ca4aebb64fbfd1eef/artifacts/model
+user_id: null
+version: 1
